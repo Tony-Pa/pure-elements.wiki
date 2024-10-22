@@ -27,3 +27,15 @@ export class MyComponent extends PureElement {
   }
 }
 ```
+
+## Element Options
+The @Element() decorator takes one argument, an object literal containing configuration options for the pure-element. This allows each component to be individually configured to suit the unique needs of each project.
+Each option, its type, and whether it's required is described below.
+
+### tag
+#### Required
+
+#### Type: `string`
+
+#### Details
+
