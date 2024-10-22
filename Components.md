@@ -6,12 +6,13 @@ The whole API provided by pure-elements can be condensed in a set of decorators,
 
 Decorators are a pure compiler-time construction used by pure-elements to collect all the metadata about an element, attributes and methods it might expose, the events it might emit or even the associated stylesheets. Once all the metadata has been collected, all the decorators are removed from the output, so they don't incur any runtime overhead.
 
-* [@Element()](#Element Decorator) declares a new web component
+* [@Element()](#Element) declares a new web component
 * @Input() declares an exposed property/attribute
 * @Output() declares an exposed public method
 * @Listener() listens for DOM events
 
-# Element Decorator
+# Element
+ Decorator
 
 @ Element() is a decorator that designates a TypeScript class as a pure-element. Every pure-element gets transformed into a web component at build time.
 
