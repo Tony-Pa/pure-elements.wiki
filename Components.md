@@ -19,7 +19,7 @@ Components can be composed easily by adding the HTML tag to the `render` method.
 Here's an example of using a component within another component:
 
 ```typescript
-import { Element, Input, PureElement } from '@PureElements';
+import { Element, Input, PureElement } from 'pure-elements';
 
 @Element({
   tag: 'my-inner-component'
@@ -34,7 +34,7 @@ export class MyComponent extends PureElement {
 }
 ```
 ```typescript
-import { Element, PureElement } from '@PureElements';
+import { Element, PureElement } from 'pure-elements';
 
 @Element({
   tag: 'my-parent-component'
