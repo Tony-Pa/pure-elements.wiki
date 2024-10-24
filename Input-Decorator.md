@@ -2,7 +2,7 @@ Props are declared on a component using Pure Element's @Input() decorator, like 
 
 ```typescript
 // First, we import Input from '@PureElements'
-import { Element, Input, PureElement } from '@PureElements';
+import { Element, Input, PureElement } from 'pure-elements';
 
 @Element({
   tag: 'my-component'
