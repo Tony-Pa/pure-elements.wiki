@@ -3,7 +3,7 @@ Pure elements can emit data and events using the Event Emitter decorator.
 To dispatch [Custom DOM events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events) for other components to handle, use the @Output() decorator.
 
 ```typescript
-import { Element, Output, PureElement } from '@PureElements';
+import { Element, Output, PureElement } from 'pure-elements';
 
 @Element({
   tag: 'my-component'
@@ -46,7 +46,7 @@ export interface IOutputProps {
 Example:
 
 ```typescript
-import { Element, Output, PureElement } from '@PureElements';
+import { Element, Output, PureElement } from 'pure-elements';
 
 ...
 export class MyComponent extends PureElement {
