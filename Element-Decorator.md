@@ -1,7 +1,7 @@
 @Element() is a decorator that designates a TypeScript class as a pure-element. Every pure-element gets transformed into a web component at build time.
 
 ```typescript
-import { Element, PureElement } from '@PureElements';
+import { Element, PureElement } from 'pure-elements';
 
 @Element({
   tag: 'my-component'
@@ -31,7 +31,7 @@ Ideally, the tag name is a globally unique value. Having a globally unique value
 #### Example:
 
 ```typescript
-import { Element, PureElement } from '@PureElements';
+import { Element, PureElement } from 'pure-elements';
 
 @Element({
   tag: 'my-component'
@@ -56,7 +56,7 @@ A string that contains inlined CSS instead of using an external stylesheet. The 
 #### Example:
 
 ```typescript
-import { Element, PureElement } from '@PureElements';
+import { Element, PureElement } from 'pure-elements';
 import css from './my-component.element.css';
 
 @Element({
