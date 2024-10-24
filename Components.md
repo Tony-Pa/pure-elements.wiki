@@ -8,8 +8,8 @@ Decorators are a pure compiler-time construction used by pure-elements to collec
 
 * [@Element()](Element-Decorator) declares a new web component
 * [@Input()](Input-Decorator) declares an exposed property/attribute
-* @Output() declares an exposed public method
-* @Listener() listens for DOM events
+* [@Output()](Output-Decorator) declares an exposed public method
+* [@Listener()](Listener-Decorator) listens for DOM events
 
 
 ## Embedding or Nesting Elements
