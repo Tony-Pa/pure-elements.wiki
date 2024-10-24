@@ -3,7 +3,7 @@
 #### Example:
 
 ```typescript
-import { Element, Listener, PureElement } from '@PureElements';
+import { Element, Listener, PureElement } from 'pure-elements';
 
 @Element({
   tag: 'my-component'
